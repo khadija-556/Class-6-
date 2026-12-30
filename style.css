@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(106, 106, 159);
+    margin: 0 auto;
+    position: relative;
+}
+.one{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.two{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    
+}
+.three{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+   
+}
+.four
+{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+   
+}
+.five
+{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+   
+}
+.six
+{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+   
+}
+.seven{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+   
+}
+.eight{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+   
+}
+.nine{
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    position: relative;
+   
+
+}
+.nineOne{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(71, 255, 86);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    position:absolute ;
+   
+
+}
