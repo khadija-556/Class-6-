@@ -1,0 +1,18 @@
+.main {
+    height: 360px;
+    width: 600px;
+    background-color: #006A4E; /* Green */
+    margin: 50px auto;
+    position: relative;
+}
+
+.red {
+    height: 240px;
+    width: 240px;
+    background-color: #F42A41; /* Red */
+    border-radius: 50%;
+    position: absolute;
+    left: 45%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
