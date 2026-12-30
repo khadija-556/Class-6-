@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(204, 204, 232);
+    margin: 0 auto;
+    position: relative;
+}
+.red-box{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    position: absolute;
+    left: 25px;
+    top:25px;
+    z-index: 1;
+
+
+}
+.blue-box{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(51, 0, 255);
+    position: absolute;
+    left: 50px;
+    top:50px;
+    z-index: 999;
+    
+
+}
+.pink-box{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 200);
+    position: absolute;
+    left: 75px;
+    top:75px;
+    z-index: 99;
+    
+
+}
