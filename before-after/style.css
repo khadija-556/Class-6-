@@ -8,30 +8,56 @@
     height: 500px;
     padding: 100px;
     width: 500px;
-    background-color: rgb(253, 253, 254);
+    background-color: rgb(252, 252, 252);
     margin: 0 auto;
     text-align: center;
+ 
 }
 .main h1{
     position: relative;
     display: inline-block;
 }
-.main h1::after{
+
+.container {
+    display: flex;
+    width: 100px;
+}
+.container .middle{
+    width: 300px;
+}
+.left h1::after{
     position: absolute;
     height: 2px;
-    width: 100px;
-    background-color: blue;
+    width: 50px;
+    background-color: rgb(19, 6, 196);
+    content: "";
+    left: -50px;
+    bottom: -8px;
+}
+.middle h1::after{
+    position: absolute;
+    height: 2px;
+    width: 50px;
+    background-color: rgb(19, 6, 196);
     content: "";
     left: 0;
     bottom: 0;
 }
-.main h1::before{
+.middle h1::before{
     position: absolute;
     height: 2px;
-    width: 100px;
-    background-color: blue;
+    width: 50px;
+    background-color: rgb(19, 6, 196);
     content: "";
     right: 0;
     top: 0;
 }
-
+.right h1::before{
+    position: absolute;
+    height: 2px;
+    width: 50px;
+    background-color: rgb(47, 12, 220);
+    content: "";
+    right: -50px;
+    top: 8px;
+}
